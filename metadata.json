@@ -1,0 +1,6 @@
+{
+  "name": "Praveen Portfolio",
+  "description": "Professional portfolio website and standalone HTML exporter for Praveen Kankali (B.Tech AI & ML).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

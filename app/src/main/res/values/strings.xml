@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Praveen Portfolio</string>
+    <string name="website_tab_label">Live Website</string>
+    <string name="source_tab_label">HTML Source</string>
+    <string name="export_html_action">Save HTML</string>
+    <string name="share_html_action">Share Code</string>
+    <string name="copy_html_action">Copy HTML</string>
+    <string name="open_github_action">Open GitHub</string>
+    <string name="send_email_action">Send Email</string>
+</resources>
